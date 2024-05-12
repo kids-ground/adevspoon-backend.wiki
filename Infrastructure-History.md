@@ -1,5 +1,5 @@
 
-## v2
+## v2 (24.04 ~ )
 - 3티어 아키텍쳐(ALB - EC2 - RDS)
 - Github Actions + AWS Code Deploy를 이용한 무중단 배포(블루/그린 배포)
 
@@ -7,7 +7,7 @@
 
 <br />
 
-## v1
+## v1 (22.06 ~ 24.03)
 - 서버리스 아키텍쳐(API Gateway + AWS Lambda)
 - 배포 : Serverless Framework 사용
 
