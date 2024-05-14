@@ -1,4 +1,4 @@
-Branch 전략
+Branch 전략  
 ![adevspoon-automation](https://github.com/kids-ground/adevspoon-backend/assets/52196792/957ffd4d-9daa-499f-91e7-d68e2be5dca6)
 
 ### Issue
