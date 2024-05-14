@@ -7,8 +7,12 @@ Branch 전략
 - `hotfix` : 긴급 수정
 - `refactoring` : 리팩토링
 
+<br />
+
 ## Commit
 - `{깃모지} 메세지` : Gitmoji 기반 메시지 작성
+
+<br />
 
 ## Branch
 - `release/api-v*.*.*` : 배포 전 dev 테스트용 브랜치
@@ -16,6 +20,8 @@ Branch 전략
 - `feat/#{iusseNo}` : (기능 개발)  
 - `bugfix/#{issueNo}` : (버그 수정)
 - `hotfix/{tag}+{fixNo}` : (긴급 수정) tag 기준으로 생성, 배포 버전에서 발생한 문제 수정
+
+<br />
 
 ## Pull Request 
 PR Template 기반으로 작성
