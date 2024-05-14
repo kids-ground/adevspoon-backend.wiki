@@ -1,7 +1,6 @@
 
-### ⚖️ Project Structure
 멀티 모듈 구조로 외부 시스템과의 느슨한 연결에 집중하여 패키지를 분리.  
-환경설정 정보는 git submodule로 pivate 레포지토리에서 따로 관리하고 gradle build시 fetch하도록 설정.
+환경설정 정보는 git submodule로 pivate 레포지토리에서 따로 관리하고 build시 fetch하도록 설정.
 ```bash
 ├── adevspoon-api     ### API 모듈 ###
 │    ├── common  # 전역적으로 사용되는 컴포넌트  
